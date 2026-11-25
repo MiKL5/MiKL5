@@ -6,7 +6,7 @@
 **Project** | **Description** | **Tech Stack**
 :-:|---|--:
 **[GDPR Audit of an AI](https://github.com/MiKL5/gdpr-ai-compliance-audit-housing-ml)** | Streamlit prediction app that is compliant with European standards | <small> `Python`, `Streamlit`, `Random Forest`, `Scikit-learn` </small>
-**[Linceul-Audit](https://github.com/MiKL5/machine-learning-projects/blob/main/projects/dimensionReductionUsingLDA-SVD)** <small><kbd><i>In progress</i></kbd></small> | Financial fraud detection by correlating flows and unstructured data | <small> `Python`, `PostgreSQL`<sub> _and learning:_ `Java`, `ONNX`, `pgvector`</sub></small>
+**[Linceul-Audit](https://github.com/MiKL5/machine-learning-projects/blob/main/projects/dimensionReductionUsingLDA-SVD)**<br><small><kbd><i>In progress</i></kbd></small> | Financial fraud detection by correlating flows and unstructured data | <small> `Python`, `PostgreSQL`<br><sub> _learning:_ `Java`, `ONNX`, `pgvector`</sub></small>
 **[Dimensionality Reduction](https://github.com/MiKL5/machine-learning-projects/blob/main/projects/dimensionReductionUsingLDA-SVD)** | Comparison of LDA and truncated SVD to reduce dimensionality | <small> `Python`, `Scikit-learn`, `Matplotlib`, `Jupyter Notebook` </small>
 
 <h3><b>Technologies</b></h3>
@@ -31,7 +31,7 @@ DBMS | BI and Data Environments | Tools
 **Projet** | **Description** | **Stack technique**
 :-:|---|--:
 **[Audit RGPD d’une IA](https://github.com/MiKL5/gdpr-ai-compliance-audit-housing-ml)** | Application de prédiction conforme aux normes européennes | <small> `Python`, `Streamlit`, `Random Forest`, `Scikit-learn` </small>
-**Linceul-Audit**  <small><kbd><i>En conception</i></kbd></small> | Détection de fraude financière par corrélation de flux et de données non structurées | <small> `Python`, `PostgreSQL`<br><sub>*Apprentissage de* `Java`, `ONNX`, `pgvector`</sub></small>
+**[Linceul-Audit](https://github.com/MiKL5/machine-learning-projects/blob/main/projects/dimensionReductionUsingLDA-SVD)**<br><small><kbd><i>En conception</i></kbd></small> | Détection de fraude financière par corrélation de flux et de données non structurées | <small> `Python`, `PostgreSQL`<br><sub>*Apprentissage de* `Java`, `ONNX`, `pgvector`</sub></small>
 **[Réduction de dimensionnalité](https://github.com/MiKL5/machine-learning-projects/blob/main/projects/dimensionReductionUsingLDA-SVD)** | Comparatif LDA et SVD tronquée pour réduire la dimensionnalité | <small> `Python`, `Scikit-learn`, `Matplotlib`, `Jupyter Notebook` </small>
 
 <h3><b>Technologies</b></h3>
