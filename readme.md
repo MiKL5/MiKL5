@@ -11,9 +11,9 @@ Project | Description | Tech Stack
 
 <h3><b>Technologies</b></h3>
 
-Language | Data Science Libraries | Web
+Language | Data Science Libraries | Web development
 :-:|:-:|:-:
-<a href="https://github.com/MiKL5/Python"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python" width="30" height="auto"></a>|<a><img src="assets/numPy.svg" alt="NumPy" height="30"><img src="assets/pandas.svg" alt="Pandas" height="30"><br><img src="https://upload.wikimedia.org/wikipedia/commons/0/05/Scikit_learn_logo_small.svg" alt="Scikit-learn" height="30"></a>|<a><img src="https://upload.wikimedia.org/wikipedia/commons/9/99/Unofficial_JavaScript_logo_2.svg" alt="JavaScript" height="26">&nbsp;<img src="https://www.php.net/images/logos/new-php-logo.svg" alt="PHP" height="26"> <br> <picture><source media="(prefers-color-scheme: dark)" srcset="https://symfony.com/logos/symfony_white_03.png"><source media="(prefers-color-scheme: light)" srcset="https://symfony.com/logos/symfony_black_03.svg"><img src="https://symfony.com/logos/symfony_black_03.png" alt="Symfony" height="32"></picture>&nbsp;<img src="https://cdn.simpleicons.org/streamlit" alt="Streamlit" height="34"></a>
+<a href="https://github.com/MiKL5/Python"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python" width="30" height="auto"></a>|<a><img src="assets/numPy.svg" alt="NumPy" height="30"><img src="assets/pandas.svg" alt="Pandas" height="30"><br><img src="https://upload.wikimedia.org/wikipedia/commons/0/05/Scikit_learn_logo_small.svg" alt="Scikit-learn" height="30"></a>|<a><img src="https://upload.wikimedia.org/wikipedia/commons/9/99/Unofficial_JavaScript_logo_2.svg" alt="JavaScript" height="26"><img src="https://www.php.net/images/logos/new-php-logo.svg" alt="PHP" height="26"> <br> <picture><source media="(prefers-color-scheme: dark)" srcset="https://symfony.com/logos/symfony_white_03.png"><source media="(prefers-color-scheme: light)" srcset="https://symfony.com/logos/symfony_black_03.svg"><img src="https://symfony.com/logos/symfony_black_03.png" alt="Symfony" height="32"></picture><img src="https://cdn.simpleicons.org/streamlit" alt="Streamlit" height="34"></a>
 
 DBMS | BI and Data Environments | Tools
 :-:|:-:|:-:
@@ -37,7 +37,7 @@ Projet | Description | Stack technique
 
 <h3><b>Technologies</b></h3>
 
-Langage | Bibliothèques de data science | Web
+Langage | Bibliothèques de data science | Développement web
 :-:|:-:|:-:
 <a href="https://github.com/MiKL5/Python"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python" width="30" height="auto"></a>|<a><img src="assets/numPy.svg" alt="NumPy" height="30"><img src="assets/pandas.svg" alt="Pandas" height="30"><br><img src="https://upload.wikimedia.org/wikipedia/commons/0/05/Scikit_learn_logo_small.svg" alt="Scikit-learn" height="30"></a>|<a><img src="https://upload.wikimedia.org/wikipedia/commons/9/99/Unofficial_JavaScript_logo_2.svg" alt="JavaScript" height="26"> <img src="https://www.php.net/images/logos/new-php-logo.svg" alt="PHP" height="26"><br><picture><source media="(prefers-color-scheme: dark)" srcset="https://symfony.com/logos/symfony_white_03.png"><source media="(prefers-color-scheme: light)" srcset="https://symfony.com/logos/symfony_black_03.svg"><img src="https://symfony.com/logos/symfony_black_03.png" alt="Symfony" height="32"></picture> <img src="https://cdn.simpleicons.org/streamlit" alt="Streamlit" height="34"></a>
 
