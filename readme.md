@@ -21,7 +21,7 @@ DBMS | BI and Data Environments | Tools
 
 <br>
 
-<a href="https://mikl5.github.io/home/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/_-Portfolio-582900?style=flat-square&logo=githubpages&logoColor=white&logoSize=auto&labelColor=black"><source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/badge/_-Portfolio-582900?style=flat-square&logo=githubpages&logoColor=black&logoSize=auto&labelColor=white"><img src="https://img.shields.io/badge/_-Portfolio-582900?style=flat-square&logo=githubpages&logoColor=black&logoSize=auto&labelColor=white" alt="Portfolio"></picture></a>&nbsp;&nbsp;&nbsp;&nbsp;[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=&logoColor=white)](https://www.linkedin.com/in/mikl5/)
+<a href="https://mikl5.github.io/home/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/_-Portfolio-582900?style=flat-square&logo=githubpages&logoColor=white&logoSize=auto&labelColor=black"><source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/badge/_-Portfolio-582900?style=flat-square&logo=githubpages&logoColor=black&logoSize=auto&labelColor=white"><img src="https://img.shields.io/badge/_-Portfolio-582900?style=flat-square&logo=githubpages&logoColor=black&logoSize=auto&labelColor=white" alt="Portfolio"></picture></a>&nbsp;&nbsp;&nbsp;&nbsp;[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=&logoColor=white)](https://www.linkedin.com/in/mickael-gaillard/)
 
 </div>
 </details><details><summary>🇫🇷</summary>
@@ -47,6 +47,6 @@ SGBD | BI et environnements de données | Outils
 
 <br>
 
-<a href="https://mikl5.github.io/home/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/_-Portfolio-582900?style=flat-square&logo=githubpages&logoColor=white&logoSize=auto&labelColor=black"><source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/badge/_-Portfolio-582900?style=flat-square&logo=githubpages&logoColor=black&logoSize=auto&labelColor=white"><img src="https://img.shields.io/badge/_-Portfolio-582900?style=flat-square&logo=githubpages&logoColor=black&logoSize=auto&labelColor=white" alt="Portfolio"></picture></a>&nbsp;&nbsp;&nbsp;&nbsp;[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=&logoColor=white)](https://www.linkedin.com/in/mikl5/)
+<a href="https://mikl5.github.io/home/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/_-Portfolio-582900?style=flat-square&logo=githubpages&logoColor=white&logoSize=auto&labelColor=black"><source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/badge/_-Portfolio-582900?style=flat-square&logo=githubpages&logoColor=black&logoSize=auto&labelColor=white"><img src="https://img.shields.io/badge/_-Portfolio-582900?style=flat-square&logo=githubpages&logoColor=black&logoSize=auto&labelColor=white" alt="Portfolio"></picture></a>&nbsp;&nbsp;&nbsp;&nbsp;[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=&logoColor=white)](https://www.linkedin.com/in/mickael-gaillard/)
 
 </div></details>
